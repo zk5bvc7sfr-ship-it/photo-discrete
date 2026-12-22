@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo Propre: Datenschutz und Nutzungsbedingungen</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --fond: #f6f7fa; --carte: #ffffff; --texte: #171a21; --discret: #565d6b;
+  --trait: #dfe3ea; --accent: #1f56d8; --sur-accent: #ffffff; --attention: #8a4a00; --attention-fond: #fff0dc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #0d1017; --carte: #171b24; --texte: #eef1f6; --discret: #a7afbd;
+    --trait: #2a303c; --accent: #8db1ff; --sur-accent: #0d1017; --attention: #ffc37a; --attention-fond: #3a2810;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--fond); color: var(--texte);
+  font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 3rem; }
+h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); line-height: 1.2; margin: 0 0 .5rem; text-wrap: balance; }
+h2 { font-size: 1.45rem; line-height: 1.3; margin: 3rem 0 .75rem; scroll-margin-top: 1rem; }
+h3 { font-size: 1.1rem; margin: 1.75rem 0 .35rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+a { color: var(--accent); text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.date { color: var(--discret); }
+.resume { background: var(--carte); border: 1px solid var(--trait); border-radius: 14px; padding: 1.25rem 1.25rem .5rem; margin: 1.75rem 0; }
+.resume h2 { margin-top: 0; font-size: 1.2rem; }
+nav ul { list-style: none; padding: 0; }
+nav a { display: inline-block; padding: .45rem 0; }
+.tableau { overflow-x: auto; margin: 0 0 1rem; border: 1px solid var(--trait); border-radius: 14px; background: var(--carte); }
+table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+th, td { text-align: left; vertical-align: top; padding: .75rem 1rem; border-bottom: 1px solid var(--trait); }
+tr:last-child td, tr:last-child th { border-bottom: 0; }
+thead th { color: var(--discret); font-weight: 600; }
+tbody th { font-weight: 600; min-width: 8.5rem; }
+@media (max-width: 34rem) {
+  table, tbody, tr, th, td { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  tbody tr { padding: .75rem 1rem; border-bottom: 1px solid var(--trait); }
+  tbody tr:last-child { border-bottom: 0; }
+  th, td { border: 0; padding: 0; }
+  td + td::before { content: "Wohin: "; color: var(--discret); }
+}
+.brouillon { background: var(--attention-fond); color: var(--attention); text-align: center; padding: .75rem 1.25rem; font-weight: 600; }
+footer { margin-top: 3.5rem; padding-top: 1.25rem; padding-bottom: 3rem; border-top: 1px solid var(--trait); color: var(--discret); }
+@media print { .brouillon { border: 1px solid; } body { background: #fff; } }
+.langues { max-width: 44rem; margin: 0 auto; padding: .5rem 1.25rem 0; color: var(--discret); }
+.langues p { margin: 0; }
+.langues a, .langues strong { display: inline-block; padding: .6rem .15rem; }
+.bouton { display: inline-block; background: var(--accent); color: var(--sur-accent); font-weight: 600; text-decoration: none; border-radius: 12px; padding: .75rem 1.1rem; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<nav class="langues" aria-label="Sprache"><p><a href="../" hreflang="fr" lang="fr">Français</a> · <strong lang="de" aria-current="page">Deutsch</strong> · <a href="../it/" hreflang="it" lang="it">Italiano</a> · <a href="../en/" hreflang="en" lang="en">English</a></p></nav>
+<header>
+<h1>Photo Propre: Datenschutz und Nutzungsbedingungen</h1>
+<p class="date">Fassung vom 22. Dezember 2026.</p>
+</header>
+<main id="contenu">
+<section class="resume">
+<h2>Das Wichtigste</h2>
+<ul>
+<li>Ihre Fotos bleiben auf Ihrem Gerät. Der Anbieter erhält sie nicht und kann sie nicht sehen.</li>
+<li>Kein Konto, keine Werbung, keine Auswertung Ihres Verhaltens, kein Verkauf von Daten.</li>
+<li>Das Originalfoto wird nie verändert oder gelöscht: Die App speichert eine Kopie.</li>
+</ul>
+</section>
+<h2>Wer verantwortlich ist</h2>
+<p>Photo Propre wird von Christophe Lenfant herausgegeben, einer Privatperson in der Schweiz. Kontakt: <a href="mailto:contactcjml.app@icloud.com?subject=Photo%20Propre">contactcjml.app@icloud.com</a>.</p>
+<h2>1. Ihre Daten</h2>
+<h3>Was die App verwendet</h3>
+<div class="tableau"><table><thead><tr><th scope="col">Daten</th><th scope="col">Wohin sie gehen</th></tr></thead><tbody>
+<tr><th scope="row">Ihre Fotos und deren versteckte Angaben</th><td>nur auf Ihrem Gerät</td></tr>
+<tr><th scope="row">Ihre Einstellungen und, auf dem Mac, die von Ihnen erlaubten Ordner</th><td>nur auf Ihrem Gerät</td></tr>
+<tr><th scope="row">Die Gratis-Testphase und der Kauf</th><td>Apple (App Store); Ihr Gerät bewahrt den Beleg auf</td></tr>
+</tbody></table></div>
+<p>Die App sendet nichts ins Internet und enthält keine Programme für Werbung, Statistik oder soziale Netzwerke. Ihr Gerät kann ein von Ihnen gewähltes Foto aus Ihrer iCloud holen, wenn es noch nicht auf dem Gerät ist.</p>
+<p>Auf iPhone und iPad liegen die gewählten Fotos und noch nicht abgelegte Kopien in einem temporären Ordner der App, der beim nächsten Öffnen geleert wird. Auf dem Mac gilt das auch für ein Foto, das aus der App «Fotos» gezogen wurde.</p>
+<h3>Berechtigungen</h3>
+<p>Auf iPhone und iPad wählen Sie Ihre Fotos im Fenster von Apple: Die App sieht nur diese. Um eine Kopie in «Fotos» abzulegen, bittet sie nur um das Recht, Fotos hinzuzufügen, nicht, sie anzusehen. Sie können ablehnen und die Kopie in «Dateien» ablegen. Auf dem Mac liest die App die Fotos, die Sie öffnen, und schreibt in den Ordner, den Sie erlauben.</p>
+<h3>Testphase und Kauf</h3>
+<p>Beides läuft über den App Store. Apple wickelt die Zahlung nach den eigenen Datenschutzregeln ab. Die App liest nur den Beleg von Apple auf Ihrem Gerät: den Beginn der Testphase und den Kauf. Der Anbieter erhält weder Ihren Namen noch Ihre Kartendaten. Apple zeigt ihm Verkaufszahlen ohne Ihre Identität.</p>
+<h3>Links</h3>
+<p>Die App kann diese Seite, die Bedingungen von Apple, Ihr E-Mail-Programm oder das Telefon öffnen, aber nur, wenn Sie einen Link antippen. Diese Seite liegt bei GitHub. GitHub kann aus Sicherheitsgründen die Internetadresse der Besucher speichern. Die Seite enthält weder Cookies noch Messwerkzeuge.</p>
+<h3>Wie lange, und wie Sie alles löschen</h3>
+<p>Ihre Kopien bleiben dort, wo Sie sie gespeichert haben, solange Sie sie behalten. Der Anbieter hat nichts zu löschen, denn er erhält nichts. Wenn Sie die App löschen, verschwinden ihre Einstellungen und temporären Dateien.</p>
+<h3>Wenn Sie uns schreiben</h3>
+<p>Ihre E-Mail-Adresse und Ihre Nachricht dienen nur dazu, Ihnen zu antworten. Sie werden spätestens 12 Monate nach dem Ende des Austauschs gelöscht.</p>
+<h3>Ihre Rechte</h3>
+<p>Die europäische Verordnung (DSGVO) und das Schweizer Gesetz (DSG) geben Ihnen das Recht, Auskunft über Ihre Daten, deren Berichtigung oder Löschung zu verlangen. Das betrifft nur Nachrichten, die Sie uns geschickt haben. Sie können sich auch an den <a href="https://www.edoeb.admin.ch/de">Eidgenössischen Datenschutzbeauftragten (EDÖB)</a> in der Schweiz oder an die Behörde Ihres Landes wenden.</p>
+<h2>2. Nutzungsbedingungen</h2>
+<h3>Wozu die App dient</h3>
+<p>Photo Propre erstellt eine Kopie eines Fotos ohne dessen versteckte Angaben. Die App kann auch Gesichter, Texte oder andere Bereiche verdecken, das Foto eines Dokuments verbessern, das Format ändern und die Datei verkleinern.</p>
+<h3>Was Sie prüfen müssen</h3>
+<ul>
+<li>Die automatische Suche nach Gesichtern und Texten kann etwas übersehen. Sie können Bereiche von Hand hinzufügen.</li>
+<li>Bei kleinen Quadraten lässt sich ein Gesicht oder ein Text eventuell noch erahnen. Nehmen Sie für Wichtiges grosse Quadrate oder den schwarzen Block.</li>
+<li>Das Bild selbst kann einen Ort oder eine Person zeigen. Sehen Sie sich die Kopie immer an, bevor Sie sie teilen.</li>
+<li>Die App garantiert keine Anonymität.</li>
+</ul>
+<h3>Ihre Fotos</h3>
+<p>Sie gehören Ihnen. Verwenden Sie nur Fotos, die Sie verwenden dürfen, und respektieren Sie die abgebildeten Personen. Verwenden Sie die App nicht, um jemanden zu täuschen oder einen Beweis zu beseitigen.</p>
+<h3>Lizenz</h3>
+<p>Die App wird Ihnen lizenziert, nicht verkauft, gemäss der <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard-Lizenzvereinbarung von Apple</a> (auf Englisch). Die vorliegenden Bedingungen ergänzen diese Vereinbarung.</p>
+<h3>Testphase und Preis</h3>
+<ul>
+<li><strong>7 Tage testen</strong>: gratis, alles inbegriffen, einmal pro Apple Account. Am Ende wird nichts abgebucht.</li>
+<li><strong>Einmalkauf</strong>: einmal bezahlt, ohne Abo, für iPhone, iPad und Mac mit demselben Apple Account.</li>
+</ul>
+<p>Ohne Kauf können Sie nach der Testphase weiterhin ein Foto öffnen und sehen, was es verrät, aber keine Kopie mehr erstellen. Bereits erstellte Kopien gehören Ihnen. Der Preis wird in der App vor der Testphase und vor dem Kauf angezeigt. Bezahlt wird bei Apple. Für eine Rückerstattung wenden Sie sich an Apple: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+<h3>Haftung</h3>
+<p>Die App wird mit Sorgfalt entwickelt, kann aber Fehler enthalten. Soweit gesetzlich zulässig, haftet der Anbieter nicht für Schäden durch falsche Nutzung oder durch das Teilen einer nicht geprüften Kopie. Nichts hier schränkt die Rechte ein, die Ihnen das Recht Ihres Landes als Verbraucherin oder Verbraucher gibt.</p>
+<h3>Änderungen</h3>
+<p>Wenn sich diese Seite ändert, wird die neue Fassung hier mit ihrem Datum veröffentlicht.</p>
+<h3>Anwendbares Recht</h3>
+<p>Diese Bedingungen unterstehen dem Schweizer Recht. Sind Sie Verbraucherin oder Verbraucher in der Europäischen Union, behalten Sie den Schutz der Gesetze Ihres Landes und können dessen Gerichte anrufen.</p>
+<h2>3. Kontakt</h2>
+<p>Christophe Lenfant, E-Mail: <a href="mailto:contactcjml.app@icloud.com?subject=Photo%20Propre">contactcjml.app@icloud.com</a>. Telefon und Postadresse: in der App unter «Datenschutz und Hilfe». Antwort auf Französisch.</p>
+<p><a href="../../aide/de/">Hilfe und häufige Fragen</a></p>
+</main>
+<footer><p>Photo Propre, App für iPhone, iPad und Mac. iPhone, iPad, Mac, iCloud und App Store sind Marken von Apple Inc.</p><p>© 2026 Christophe Lenfant</p></footer>
+</body>
+</html>

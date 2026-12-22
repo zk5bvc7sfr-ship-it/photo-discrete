@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo Propre: privacy and terms</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --fond: #f6f7fa; --carte: #ffffff; --texte: #171a21; --discret: #565d6b;
+  --trait: #dfe3ea; --accent: #1f56d8; --sur-accent: #ffffff; --attention: #8a4a00; --attention-fond: #fff0dc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #0d1017; --carte: #171b24; --texte: #eef1f6; --discret: #a7afbd;
+    --trait: #2a303c; --accent: #8db1ff; --sur-accent: #0d1017; --attention: #ffc37a; --attention-fond: #3a2810;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--fond); color: var(--texte);
+  font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 3rem; }
+h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); line-height: 1.2; margin: 0 0 .5rem; text-wrap: balance; }
+h2 { font-size: 1.45rem; line-height: 1.3; margin: 3rem 0 .75rem; scroll-margin-top: 1rem; }
+h3 { font-size: 1.1rem; margin: 1.75rem 0 .35rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+a { color: var(--accent); text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.date { color: var(--discret); }
+.resume { background: var(--carte); border: 1px solid var(--trait); border-radius: 14px; padding: 1.25rem 1.25rem .5rem; margin: 1.75rem 0; }
+.resume h2 { margin-top: 0; font-size: 1.2rem; }
+nav ul { list-style: none; padding: 0; }
+nav a { display: inline-block; padding: .45rem 0; }
+.tableau { overflow-x: auto; margin: 0 0 1rem; border: 1px solid var(--trait); border-radius: 14px; background: var(--carte); }
+table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+th, td { text-align: left; vertical-align: top; padding: .75rem 1rem; border-bottom: 1px solid var(--trait); }
+tr:last-child td, tr:last-child th { border-bottom: 0; }
+thead th { color: var(--discret); font-weight: 600; }
+tbody th { font-weight: 600; min-width: 8.5rem; }
+@media (max-width: 34rem) {
+  table, tbody, tr, th, td { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  tbody tr { padding: .75rem 1rem; border-bottom: 1px solid var(--trait); }
+  tbody tr:last-child { border-bottom: 0; }
+  th, td { border: 0; padding: 0; }
+  td + td::before { content: "Where: "; color: var(--discret); }
+}
+.brouillon { background: var(--attention-fond); color: var(--attention); text-align: center; padding: .75rem 1.25rem; font-weight: 600; }
+footer { margin-top: 3.5rem; padding-top: 1.25rem; padding-bottom: 3rem; border-top: 1px solid var(--trait); color: var(--discret); }
+@media print { .brouillon { border: 1px solid; } body { background: #fff; } }
+.langues { max-width: 44rem; margin: 0 auto; padding: .5rem 1.25rem 0; color: var(--discret); }
+.langues p { margin: 0; }
+.langues a, .langues strong { display: inline-block; padding: .6rem .15rem; }
+.bouton { display: inline-block; background: var(--accent); color: var(--sur-accent); font-weight: 600; text-decoration: none; border-radius: 12px; padding: .75rem 1.1rem; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<nav class="langues" aria-label="Language"><p><a href="../" hreflang="fr" lang="fr">Français</a> · <a href="../de/" hreflang="de" lang="de">Deutsch</a> · <a href="../it/" hreflang="it" lang="it">Italiano</a> · <strong lang="en" aria-current="page">English</strong></p></nav>
+<header>
+<h1>Photo Propre: privacy and terms</h1>
+<p class="date">Version of 22 December 2026.</p>
+</header>
+<main id="contenu">
+<section class="resume">
+<h2>In short</h2>
+<ul>
+<li>Your photos stay on your device. The publisher does not receive them and cannot see them.</li>
+<li>No account, no advertising, no tool measuring what you do, no sale of data.</li>
+<li>The original photo is never changed or deleted: the app saves a copy.</li>
+</ul>
+</section>
+<h2>Who is responsible</h2>
+<p>Photo Propre is published by Christophe Lenfant, a private individual in Switzerland. Contact: <a href="mailto:contactcjml.app@icloud.com?subject=Photo%20Propre">contactcjml.app@icloud.com</a>.</p>
+<h2>1. Your data</h2>
+<h3>What the app uses</h3>
+<div class="tableau"><table><thead><tr><th scope="col">Data</th><th scope="col">Where it goes</th></tr></thead><tbody>
+<tr><th scope="row">Your photos and their hidden information</th><td>your device only</td></tr>
+<tr><th scope="row">Your settings and, on Mac, the folders you allowed</th><td>your device only</td></tr>
+<tr><th scope="row">The free trial and the purchase</th><td>Apple (App Store); your device keeps the receipt</td></tr>
+</tbody></table></div>
+<p>The app sends nothing over the internet and contains no advertising, statistics or social network software. Your device may fetch a photo you chose from your iCloud if it is not on the device yet.</p>
+<p>On iPhone and iPad, the photos you choose and the copies you have not saved yet go through a temporary folder of the app, emptied the next time it opens. On Mac, this also applies to a photo dragged from the Photos app.</p>
+<h3>Permissions</h3>
+<p>On iPhone and iPad, you choose your photos in Apple’s window: the app sees only those. To save a copy to Photos, it asks only for permission to add, not to look. You can refuse and save the copy to Files. On Mac, it reads the photos you open and writes to the folder you allow.</p>
+<h3>Free trial and purchase</h3>
+<p>Both go through the App Store. Apple handles payment under its own privacy rules. The app reads only Apple’s receipt kept on your device: the start date of the trial and the purchase. The publisher receives neither your name nor your card details. Apple provides sales figures without your identity.</p>
+<h3>Links</h3>
+<p>The app can open this page, Apple’s terms, your mail app or the phone, only when you tap a link. This page is hosted by GitHub, which may record visitors’ internet addresses for security. It contains no cookies and no measuring tool.</p>
+<h3>How long, and how to erase everything</h3>
+<p>Your copies stay where you saved them for as long as you keep them. The publisher receives nothing, so there is nothing to erase. Deleting the app erases its settings and temporary files.</p>
+<h3>If you write to us</h3>
+<p>Your email address and message are used only to reply to you. They are deleted no later than 12 months after the end of the exchange.</p>
+<h3>Your rights</h3>
+<p>European (GDPR) and Swiss (FADP) law let you ask for access to your data, or for its correction or deletion. This concerns only the messages you sent us. You can also contact the <a href="https://www.edoeb.admin.ch/en">Federal Commissioner (FDPIC)</a> in Switzerland, or the authority in your country.</p>
+<h2>2. Terms of Use</h2>
+<h3>What the app is for</h3>
+<p>Photo Propre makes a copy of a photo without its hidden information. It can also cover faces, text or other areas, improve the photo of a document, change the format and reduce the file size.</p>
+<h3>What you need to check</h3>
+<ul>
+<li>The automatic search for faces and text can miss some. You can add areas by hand.</li>
+<li>With small squares, a face or text may still be guessed. Use large squares or the black block for anything important.</li>
+<li>The picture itself can show a place or a person. Always look at the copy before sharing it.</li>
+<li>The app does not guarantee anonymity.</li>
+</ul>
+<h3>Your photos</h3>
+<p>They remain yours. Use only photos you have the right to use, and respect the people in them. Do not use the app to deceive someone or to remove evidence.</p>
+<h3>Licence</h3>
+<p>The app is licensed to you, not sold, under <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard licence agreement</a>. These terms add to it.</p>
+<h3>Free trial and price</h3>
+<ul>
+<li><strong>7-day trial</strong>: free, everything included, once per Apple Account. Nothing is charged at the end.</li>
+<li><strong>One-time purchase</strong>: paid once, no subscription, for iPhone, iPad and Mac with the same Apple Account.</li>
+</ul>
+<p>Without a purchase after the trial, you can still open a photo and see what it reveals, but no longer make copies. Copies already made remain yours. The price is shown in the app before the trial and before the purchase. Payment is made to Apple. To request a refund, contact Apple: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+<h3>Liability</h3>
+<p>The app is made with care, but it may contain errors. To the extent permitted by law, the publisher is not liable for damage caused by misuse or by sharing a copy without checking it. Nothing here limits the rights that the law of your country gives you as a consumer.</p>
+<h3>Changes</h3>
+<p>If this page changes, the new version is published here with its date.</p>
+<h3>Applicable law</h3>
+<p>These terms follow Swiss law. If you are a consumer in the European Union, you keep the protection of your country’s laws and can go to its courts.</p>
+<h2>3. Contact us</h2>
+<p>Christophe Lenfant, email: <a href="mailto:contactcjml.app@icloud.com?subject=Photo%20Propre">contactcjml.app@icloud.com</a>. Phone and postal address: in the app, “Privacy and help”. Replies are in French.</p>
+<p><a href="../../aide/en/">Help and common questions</a></p>
+</main>
+<footer><p>Photo Propre, an app for iPhone, iPad and Mac. iPhone, iPad, Mac, iCloud and App Store are trademarks of Apple Inc.</p><p>© 2026 Christophe Lenfant</p></footer>
+</body>
+</html>
