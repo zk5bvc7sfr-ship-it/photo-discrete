@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo Discrète：隐私与使用条款</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --fond: #f6f7fa; --carte: #ffffff; --texte: #171a21; --discret: #565d6b;
+  --trait: #dfe3ea; --accent: #1f56d8; --sur-accent: #ffffff; --attention: #8a4a00; --attention-fond: #fff0dc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #0d1017; --carte: #171b24; --texte: #eef1f6; --discret: #a7afbd;
+    --trait: #2a303c; --accent: #8db1ff; --sur-accent: #0d1017; --attention: #ffc37a; --attention-fond: #3a2810;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--fond); color: var(--texte);
+  font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 3rem; }
+h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); line-height: 1.2; margin: 0 0 .5rem; text-wrap: balance; }
+h2 { font-size: 1.45rem; line-height: 1.3; margin: 3rem 0 .75rem; scroll-margin-top: 1rem; }
+h3 { font-size: 1.1rem; margin: 1.75rem 0 .35rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+a { color: var(--accent); text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.date { color: var(--discret); }
+.resume { background: var(--carte); border: 1px solid var(--trait); border-radius: 14px; padding: 1.25rem 1.25rem .5rem; margin: 1.75rem 0; }
+.resume h2 { margin-top: 0; font-size: 1.2rem; }
+nav ul { list-style: none; padding: 0; }
+nav a { display: inline-block; padding: .45rem 0; }
+.tableau { overflow-x: auto; margin: 0 0 1rem; border: 1px solid var(--trait); border-radius: 14px; background: var(--carte); }
+table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+th, td { text-align: left; vertical-align: top; padding: .75rem 1rem; border-bottom: 1px solid var(--trait); }
+tr:last-child td, tr:last-child th { border-bottom: 0; }
+thead th { color: var(--discret); font-weight: 600; }
+tbody th { font-weight: 600; min-width: 8.5rem; }
+@media (max-width: 34rem) {
+  table, tbody, tr, th, td { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  tbody tr { padding: .75rem 1rem; border-bottom: 1px solid var(--trait); }
+  tbody tr:last-child { border-bottom: 0; }
+  th, td { border: 0; padding: 0; }
+  td + td::before { content: "去向："; color: var(--discret); }
+}
+.brouillon { background: var(--attention-fond); color: var(--attention); text-align: center; padding: .75rem 1.25rem; font-weight: 600; }
+footer { margin-top: 3.5rem; padding-top: 1.25rem; padding-bottom: 3rem; border-top: 1px solid var(--trait); color: var(--discret); }
+@media print { .brouillon { border: 1px solid; } body { background: #fff; } }
+.langues { max-width: 44rem; margin: 0 auto; padding: .5rem 1.25rem 0; color: var(--discret); }
+.langues p { margin: 0; }
+.langues a, .langues strong { display: inline-block; padding: .6rem .15rem; }
+.bouton { display: inline-block; background: var(--accent); color: var(--sur-accent); font-weight: 600; text-decoration: none; border-radius: 12px; padding: .75rem 1.1rem; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<nav class="langues" aria-label="语言"><p><a href="../" hreflang="fr" lang="fr">Français</a> · <a href="../de/" hreflang="de" lang="de">Deutsch</a> · <a href="../it/" hreflang="it" lang="it">Italiano</a> · <a href="../en/" hreflang="en" lang="en">English</a> · <strong lang="zh-Hans" aria-current="page">简体中文</strong></p></nav>
+<header>
+<h1>Photo Discrète：隐私与使用条款</h1>
+<p class="date">2026 年 12 月 23 日版本。</p>
+</header>
+<main id="contenu">
+<section class="resume">
+<h2>要点</h2>
+<ul>
+<li>你的照片留在你的设备上。发布者不会收到这些照片，也无法查看。</li>
+<li>无需账户，没有广告，没有统计你使用行为的工具，也不出售数据。</li>
+<li>原始照片绝不会被修改或删除：App 存储的是一份副本。</li>
+</ul>
+</section>
+<h2>由谁负责</h2>
+<p>Photo Discrète 由个人 Christophe Lenfant（瑞士）发布。联系方式：<a href="mailto:contactcjml.app@icloud.com?subject=Photo%20Discr%C3%A8te">contactcjml.app@icloud.com</a>。</p>
+<h2>1. 你的数据</h2>
+<h3>App 使用哪些数据</h3>
+<div class="tableau"><table><thead><tr><th scope="col">数据</th><th scope="col">去向</th></tr></thead><tbody>
+<tr><th scope="row">你的照片及其隐藏信息</th><td>仅在你的设备上</td></tr>
+<tr><th scope="row">你的设置，以及在 Mac 上你允许访问的文件夹</th><td>仅在你的设备上</td></tr>
+<tr><th scope="row">免费试用和购买</th><td>Apple（App Store）；你的设备会保留收据</td></tr>
+</tbody></table></div>
+<p>App 不会向互联网发送任何内容，也不包含任何广告、统计或社交网络程序。如果你选择的照片还在你的 iCloud 中、尚未下载到设备，你的设备可能会去 iCloud 获取。</p>
+<p>在 iPhone 和 iPad 上，你选择的照片和尚未存入的副本会经过 App 的一个临时文件夹，下次打开 App 时会清空。在 Mac 上，从“照片” App 拖来的照片和你打开的 PDF 的页面也是如此；该文件夹会在退出 App 时清空。</p>
+<h3>权限</h3>
+<p>在 iPhone 和 iPad 上，你在 Apple 的窗口中选择照片：App 只能看到你选择的照片。要将副本存入“照片”，它只会请求添加的权限，而不是查看的权限。你可以拒绝，并将副本存入“文件”。在 Mac 上，App 读取你打开的照片和 PDF，并将副本写入你选择的位置或你允许访问的文件夹。</p>
+<h3>免费试用和购买</h3>
+<p>试用和购买通过 App Store 进行。付款由 Apple 按照其自己的隐私规则处理。App 会向 App Store 查询价格，并读取保留在你设备上的 Apple 收据，以了解试用的开始日期，以及你是否已购买本 App 的完整功能。发布者不会收到你的姓名，也不会收到你的银行卡信息。Apple 会向发布者显示销售数字，但不会透露你的身份。</p>
+<h3>链接</h3>
+<p>只有当你轻点或点按链接时，App 才会打开本页面、Apple 的条款、你的邮件 App 或电话功能。本页面由 GitHub 托管，GitHub 可能会出于安全考虑记录访问者的 IP 地址。本页面不含 Cookie，也不含统计工具。</p>
+<h3>保存多久，以及如何全部删除</h3>
+<p>副本会一直留在你存储的位置，直到你将其删除。发布者没有任何副本需要删除：你的照片和副本不会发送给发布者。在 iPhone 和 iPad 上，删除 App 会抹掉它的设置和临时文件。在 Mac 上，临时文件会在退出 App 时清空；但删除 App 后，它的设置和你允许访问的文件夹列表可能仍会留在 Mac 上。</p>
+<h3>如果你写信给我们</h3>
+<p>你的电子邮件地址和邮件内容仅用于回复你，最迟在沟通结束后 12 个月内删除。</p>
+<h3>你的权利</h3>
+<p>根据欧盟《通用数据保护条例》（GDPR）和瑞士《联邦数据保护法》，你可以要求查阅、更正或删除你的数据。如果你身处中国大陆，《中华人民共和国个人信息保护法》也赋予你依法查阅、复制、更正、补充和删除个人信息的权利。以上权利仅涉及你发给我们的邮件。你也可以联系瑞士的<a href="https://www.edoeb.admin.ch/en">联邦数据保护和信息专员（FDPIC，英文）</a>，或你所在国家或地区的主管机关。</p>
+<h2>2. 使用条款</h2>
+<h3>App 的用途</h3>
+<p>Photo Discrète 为照片制作一份副本，并去除序列号、作者、注释等敏感的隐藏信息。默认不保留位置。如果照片含有相机信息，默认会保留型号、日期和拍摄参数；你可以选择全部不保留，也可以选择保留真实位置。PDF 副本始终不含这些信息。</p>
+<p>App 还可以遮盖人脸、文字或其他区域，改善文稿照片，转换格式，以及缩小文件。</p>
+<h3>需要检查的内容</h3>
+<ul>
+<li>自动查找人脸和文字时可能会有遗漏。你可以手动添加区域。</li>
+<li>如果方格较小，人脸或文字仍可能被猜出。重要内容请使用大方格或黑块。</li>
+<li>画面本身可能会显示某个地点或某个人。共享前请务必查看副本。</li>
+<li>App 不保证匿名。</li>
+</ul>
+<h3>你的照片</h3>
+<p>照片始终归你所有。请只使用你有权使用的照片，并尊重照片中的人。请勿使用本 App 欺骗他人或销毁证据。</p>
+<h3>许可</h3>
+<p>根据 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准许可协议</a>（英文），本 App 仅授权你使用，并非出售给你。本条款是对该协议的补充。</p>
+<h3>免费试用和价格</h3>
+<ul>
+<li><strong>7 天试用</strong>：免费，包含全部功能，每个 Apple 账户仅限一次。试用结束时不会扣款。</li>
+<li><strong>一次性购买</strong>：只需付款一次，无需订阅，使用同一 Apple 账户即可用于 iPhone、iPad 和 Mac。</li>
+</ul>
+<p>试用后如不购买，你仍可打开照片并查看它透露了什么，但无法再制作副本。已制作的副本仍归你所有。试用前和购买前，App 中都会显示价格。款项支付给 Apple。如需申请退款，请联系 Apple：<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>。</p>
+<h3>责任</h3>
+<p>App 经过用心制作，但仍可能存在错误。在法律允许的范围内，对于使用不当或未经检查就共享副本所造成的损失，发布者不承担责任。此处的任何内容都不会限制你所在国家或地区的法律赋予你的消费者权利。</p>
+<h3>变更</h3>
+<p>如果本页面有变更，新版本会连同日期发布在这里。</p>
+<h3>适用法律</h3>
+<p>本条款适用瑞士法律。如果你是欧盟的消费者，你仍受你所在国家法律的保护，并可向当地法院提起诉讼。</p>
+<h2>3. 联系我们</h2>
+<p>Christophe Lenfant，电子邮件：<a href="mailto:contactcjml.app@icloud.com?subject=Photo%20Discr%C3%A8te">contactcjml.app@icloud.com</a>。电话和邮寄地址：在 App 的“隐私与帮助”中。我们用法语回复。</p>
+<p><a href="../../aide/en/">帮助与常见问题（英文）</a></p>
+</main>
+<footer><p>Photo Discrète，适用于 iPhone、iPad 和 Mac 的 App。iPhone、iPad、Mac、iCloud 和 App Store 是 Apple Inc. 的商标。</p><p>© 2026 Christophe Lenfant</p></footer>
+</body>
+</html>
